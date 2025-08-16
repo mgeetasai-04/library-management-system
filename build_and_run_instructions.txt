@@ -1,0 +1,23 @@
+requriments 
+--->Install MySQL Community Server
+mysql -u lib_user -p
+
+
+
+1 run this command -->mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS library; CREATE USER IF NOT EXISTS 'lib_user'@'localhost' IDENTIFIED BY 'change_me'; GRANT ALL PRIVILEGES ON library.* To 'lib_user'@'localhost'; FLUSH PRIVILEGES; USE library; SOURCE sql/library_schema.sql;"
+enter password   -->
+
+
+
+2 run this command compile the files
+--->New-Item -ItemType Directory -Force -Path out
+--->javac -d out -cp "lib\mysql-connector-java-8.0.33.jar;." src\com\library\Main.java src\com\library\*.java src\com\library\dao\*.java src\com\library\model\*.java
+
+3 by using this command you can run the project 
+---->java -cp "out;lib\mysql-connector-java-8.0.33.jar;config" com.library.Main
+
+
+i kept default password for users as 1111
+admin name dasharath password 214490
+user names 
+
